@@ -209,3 +209,118 @@ No new logs should be created as the "Enable Logging" option is not checked, ind
 
 ***
 
+### Verify Payfast Payment Option Availability
+
+Check if the Payfast Payment Gateway option is available on the checkout page for customers.
+
+**Test Steps:**
+
+1. Add products to the cart.
+2. Proceed to the checkout page.
+3. Inspect the available payment options.
+
+**Expected Result:** 
+
+Payfast Payment Gateway option should be available as one of the payment methods on the checkout page.
+
+***
+
+### Verify Payfast Option Visibility
+
+Ensure that the Payfast Payment Gateway option is only displayed when it is enabled in the plugin settings.
+
+**Test Steps:**
+
+1. Navigate to the Payment Gateway settings or Plugins section.
+2. Find the Payfast plugin settings.
+3. Disable the Payfast Payment Gateway option.
+4. Save the settings.
+5. Proceed to the checkout page.
+ 
+**Expected Result:** 
+
+Payfast Payment Gateway option should not be visible on the checkout page since it was disabled in the plugin settings.
+
+***
+
+### Verify Payfast Payment Process
+
+Test the payment process using the Payfast Payment Gateway option.
+
+**Test Steps:**
+
+1. Add products to the cart.
+2. Proceed to the checkout page.
+3. Select the Payfast Payment Gateway option.
+4. Complete the payment process.
+
+**Expected Result:** 
+
+1. The payment process should be successful without any errors, and the customer should receive a confirmation of the successful payment.
+2. Open the Order from the WooCommerce Order section.
+3. Order should have 'Processing' status. 
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/ca6281ed-c488-4f46-ba42-2dde7c4e54d9)
+
+
+***
+
+
+### Verify Payfast Payment Confirmation
+
+Ensure that customers receive an order confirmation and payment receipt after successfully using the Payfast Payment Gateway.
+
+**Test Steps:**
+
+1. Complete a test transaction using the Payfast Payment Gateway.
+2. Check the customer's email inbox for order confirmation. 
+
+**Expected Result:** 
+
+The customer should receive an order confirmation email containing details of the purchase, and payment details should be included, confirming the successful payment made through Payfast.
+
+***
+
+### Verify Payfast Payment Failure Handling 
+
+Test how the Payfast Payment Gateway handles payment failures.
+
+**Test Steps:**
+
+1. Add products to the cart.
+1. Proceed to the checkout page.
+1. Select the Payfast Payment Gateway option.
+1. Cancel the payment process on the PayFast payment screen.
+1. Open the Order screen from the admin. 
+
+**Expected Result:** 
+
+The Payfast Payment Gateway should detect the payment failure and order status should be Cancelled. 
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/72ee73cd-3810-43ac-b06d-6dbffb55ff91)
+
+
+***
+
+### Verify ITN for Successful Payment
+
+Test if the PayFast sandbox account sends the Instant Transaction Notification (ITN) after successful payment on the checkout page.
+
+**Test Steps:**
+
+1. Add products to the cart.
+1. Proceed to the checkout page.
+1. Select the PayFast Payment Gateway option.
+1. Complete the payment process using test payment details 
+1. Wait for a few seconds to allow the ITN to be sent from the sandbox account to the specified ITN endpoint.
+1. Login on PayFast Sandbox account dashboard
+
+**Expected Result:** 
+
+![Screenshot 2023-07-26 at 10 20 35 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/506a6a53-1c37-4f9b-aa2e-7e17855d66d8)
+
+
+The ITN should be sent to the specified endpoint, and the endpoint should receive and process the ITN data. The ITN should contain details about the successful payment, including the order ID, payment status, etc.
+
+
+

@@ -322,5 +322,24 @@ Test if the PayFast sandbox account sends the Instant Transaction Notification (
 
 The ITN should be sent to the specified endpoint, and the endpoint should receive and process the ITN data. The ITN should contain details about the successful payment, including the order ID, payment status, etc.
 
+***
+
+### Test Payfast Payment Method on Block-Based Checkout
+
+To verify the functionality of the Payfast Payment method on the block-based checkout in the eCommerce platform.
 
 
+**Test Steps:**
+
+
+1. Add products to the cart.
+2. Proceed to the checkout page using the block-based checkout option.
+3. Check for the presence of the Payfast Payment method block on the checkout page.
+4. Complete the payment 
+
+Expected Result: The Payfast Payment method block should be displayed as one of the available payment options during the block-based checkout process and the order should be placed without any error. 
+
+![Screenshot 2023-07-26 at 10 28 02 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/2235583f-684f-4273-858b-760ad60cc313)
+
+
+***

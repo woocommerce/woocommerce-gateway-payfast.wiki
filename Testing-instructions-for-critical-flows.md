@@ -3,7 +3,7 @@
 
 ### Plugin Activation Without Errors
 
-To verify that the plugin can be installed and activated without encountering any errors or issues.
+Verify that the Payfast Payment Gateway plugin installs and activates successfully without any errors.
 
 **Test Steps:**
 
@@ -17,7 +17,7 @@ To verify that the plugin can be installed and activated without encountering an
 
 **Expected Result:** 
 
-The plugin should install and activate without any errors or difficulties. There should be no error messages displayed during installation or activation. The plugin should appear in the list of active plugins, and its functionality should work as intended in the store.
+The plugin should install and activate without any errors. A success message should be displayed after activation, indicating that the Payfast Payment Gateway plugin is now active.
 
 
 
@@ -33,7 +33,7 @@ If WooCommerce is not active, it should give Notice in the admin area to activat
 
 1. Go to the Plugins section of the WordPress dashboard. 
 2. Deactivate WooCommerce if active.
-3. Activate the WooCommerce EU VAT Number plugin. 
+3. Activate the plugin. 
 4. Check the header area of the dashboard. 
 5. Check the error log file
 
@@ -42,6 +42,50 @@ If WooCommerce is not active, it should give Notice in the admin area to activat
 
 A message should appear for the admin to activate the core plugin and there should not be any critical/fatal error in log file. 
 
-![Screenshot 2023-07-18 at 5 37 53 PM](https://github.com/woocommerce/woocommerce-eu-vat-number/assets/6384299/6efbea61-fcda-4520-9676-09fba828e25d)
+***
+
+Test Case: Payfast Gateway Disabled with Non-ZAR Currency
+
+To verify that the Payfast Gateway integration is disabled and displays an appropriate message when the store currency is set to a currency other than South African Rands (ZAR) in the General Settings.
+
+**Test Steps:**
+
+1. Navigate to the General Settings or Currency Settings section.
+1. Verify that the store currency is set to a currency other than ZAR (e.g., USD, EUR, GBP, etc.).
+1. Attempt to enable the Payfast Gateway integration while the store currency is set to a non-ZAR currency.
+1. Observe any error messages or notifications displayed during the enabling process.
+
+**Expected Result:** 
+
+An appropriate error message is displayed, indicating that the Payfast Gateway integration cannot be enabled with the current store currency, and it suggests changing the store currency to South African Rands (ZAR) to enable the Payfast Gateway.
+
+![Screenshot 2023-07-26 at 8 27 59 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/7e7732b7-2a24-40b3-b51b-293006ee126e)
 
 ***
+
+
+### Payfast Plugin Compatibility with ZAR Store Currency
+
+To verify that the Payfast plugin works correctly when the store currency is set to South African Rands (ZAR).
+
+**Test Steps:**
+
+
+1. Navigate to the Payment Gateway settings or Plugins section.
+2. Locate the Payfast plugin and ensure that it is enabled.
+
+**Expected Result:** 
+
+The Payfast plugin is enabled without any errors.
+Verify that all the required Payfast configuration settings are available, including Merchant ID, Merchant Key, etc.
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/c45db12d-f961-4a9c-b5ac-dc1d03a46473)
+
+
+
+***
+
+
+
+
+

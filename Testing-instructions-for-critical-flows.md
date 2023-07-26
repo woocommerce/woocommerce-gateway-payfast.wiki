@@ -1,4 +1,5 @@
-## Please follow the below instructions to execute/run cases mentioned in the critical flow.
+
+Please follow the below instructions to execute/run cases mentioned in the critical flow.
 ------
 
 ### Plugin Activation Without Errors

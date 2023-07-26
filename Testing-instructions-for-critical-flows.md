@@ -82,10 +82,129 @@ Verify that all the required Payfast configuration settings are available, inclu
 ![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/c45db12d-f961-4a9c-b5ac-dc1d03a46473)
 
 
+***
+
+### Enable Payfast Option
+
+Verify that enabling the Payfast option in the plugin settings makes it available on the checkout page for customers.
+
+**Test Steps:**
+
+1. Log in to the admin dashboard.
+2. Navigate to the Payment Gateway settings
+3. Find the Payfast plugin settings.
+4. Check the box to enable the Payfast option.
+5. Save the settings.
+
+**Expected Result:** 
+
+Payfast should be enabled and visible as a payment option on the checkout page for customers.
 
 ***
 
 
+### Title and Description Display
+
+Verify that the provided title and description are shown correctly to customers on the checkout page.
+
+**Test Steps:**
+
+1. Navigate to the Payment Gateway settings or Plugins section.
+2. Find the Payfast plugin settings.
+3. Enter a specific title and description in their respective fields.
+4. Save the settings.
+5. Proceed to the checkout page as a customer (using a test order).
+
+**Expected Result:** 
+
+![Screenshot 2023-07-26 at 8 58 11 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/7d7ed834-d34e-4e19-a91f-4a747f451c31)
+
+![Screenshot 2023-07-26 at 8 58 31 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/84e9fbf6-ae6b-495d-a4b2-19c1cde31f7a)
+
+The specified title and description should be displayed as intended on the Payfast payment option at the checkout page.
+
+***
+
+### Verify Merchant ID, Merchant Key, and Passphrase
+
+Check that the Merchant ID, Merchant Key, and Passphrase are correctly set in the Payfast gateway plugin settings.
+
+**Test Steps:**
+
+1. Log in to the eCommerce platform's admin dashboard.
+2. Navigate to the Payfast gateway plugin settings.
+3. Verify that the Merchant ID, Merchant Key, and Passphrase fields are present and labeled correctly.
+4. Enter valid values for the Merchant ID, Merchant Key, and Passphrase fields.
+5. Save the settings.
+
+**Expected Result:** 
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/363600a7-6bb1-4a01-aff4-b06eb639440b)
 
 
+The Merchant ID, Merchant Key, and Passphrase should be set correctly without any errors, and the plugin settings should be successfully saved.
+
+***
+
+### Verify Debug Email Configuration
+
+Ensure that the "Send Debug Emails" option is functional and that emails are received by the specified address (if provided).
+
+**Test Steps:**
+
+1. Navigate to the Payfast gateway plugin settings.
+1. Check the box for "Send Debug Emails."
+1. Enter a valid email address in the "Who Receives Debug E-mails?" field
+1. Save the settings.
+1. Initiate a test transaction through the Payfast gateway.
+
+**Expected Result:** 
+
+Debug emails should be sent to the specified email address, providing transaction-related information. 
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/ac4f5ff4-a0f9-498e-af96-e12f66f0aa40)
+
+
+***
+
+### Verify Enable Logging Functionality
+
+if enabling the logging option records transaction event information in the logs for troubleshooting purposes.
+
+**Test Steps:**
+
+1. Log in to the admin dashboard.
+1. Navigate to the Payfast gateway plugin settings.
+1. Check the box to enable logging.
+1. Save the settings.
+1. Perform a test transaction through the Payfast gateway.
+1. Navigate to WooCommerce > Status > Logs in the admin dashboard.
+
+**Expected Result:** 
+
+![image](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/0896b77e-25c5-4e59-860c-01bd38d7da0c)
+
+
+A new log should be created, recording transaction event information related to the test transaction made using the Payfast gateway. 
+
+***
+
+### Verify Logging when "Enable Logging" is Not Checked
+
+Ensure that no logs are created when the "Enable Logging" option is not checked.
+
+**Test Steps:**
+
+1. Log in to the eCommerce platform's admin dashboard.
+2. Navigate to the Payfast gateway plugin settings.
+3. Ensure that the "Enable Logging" option is not checked (disabled).
+4. Save the settings.
+5. Perform a test transaction through the Payfast gateway.
+6. Navigate to WooCommerce > Status > Logs in the admin dashboard.
+
+**Expected Result:** 
+
+No new logs should be created as the "Enable Logging" option is not checked, indicating that logging functionality is disabled.
+
+***
 

@@ -44,7 +44,7 @@ A message should appear for the admin to activate the core plugin and there shou
 
 ***
 
-Test Case: Payfast Gateway Disabled with Non-ZAR Currency
+### Payfast Gateway Disabled with Non-ZAR Currency
 
 To verify that the Payfast Gateway integration is disabled and displays an appropriate message when the store currency is set to a currency other than South African Rands (ZAR) in the General Settings.
 

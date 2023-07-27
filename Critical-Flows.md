@@ -1,6 +1,4 @@
 User Type | Flow Area | Flow Name | Testing instructions | E2E Test Status
 -- | -- | -- | -- | -- 
-Merchant | Installation | Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-eu-vat-number/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) | - 
-Merchant | Installation | Can see a message when the core plugin (WooCommerce) is not active | [Refer](https://github.com/woocommerce/woocommerce-eu-vat-number/wiki/Testing-instructions-for-critical-flows#can-see-a-message-when-the-core-plugin-woocommerce-is-not-active) | - 
-Merchant | Configuration | Plugin Setup and Configuration Screen | [Refer](https://github.com/woocommerce/woocommerce-eu-vat-number/wiki/Testing-instructions-for-critical-flows#plugin-setup-and-configuration-screen) | - 
-Merchant | Configuration | Plugin Setup and Configuration -  Verify Plugin related fields/setings | [Refer](https://github.com/woocommerce/woocommerce-eu-vat-number/wiki/Testing-instructions-for-critical-flows#plugin-setup-and-configuration----verify-plugin-related-fieldssettings) | - 
+Merchant | | | [Refer]() | - 
+Merchant | | | [Refer]() | - 

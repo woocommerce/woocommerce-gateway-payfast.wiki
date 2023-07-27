@@ -341,5 +341,43 @@ Expected Result: The Payfast Payment method block should be displayed as one of 
 
 ![Screenshot 2023-07-26 at 10 28 02 PM](https://github.com/woocommerce/woocommerce-gateway-payfast/assets/6384299/2235583f-684f-4273-858b-760ad60cc313)
 
+***
+
+### Test Subscription Product with PayFast Payment Gateway
+
+To verify the functionality of the PayFast Payment Gateway with a subscription product in WooCommerce.
+
+**Test Steps-**
+
+1. Install and activate WooCommerce, WooCommerce Subscriptions, and WooCommerce PayFast Gateway plugins.
+2. Create a simple subscription product
+3. Add the subscription product to the cart.
+4. Proceed to the checkout page.
+5. Select PayFast Payment Gateway as the payment method.
+6. Complete the payment process using valid test payment details (provided by PayFast sandbox environment).
+7. After successful payment, go to "My Account" > "Orders."
+8. Find the order related to the subscription purchase and click on it to view the order details.
+9. Locate the related subscription information.
+
+**Expected Result:** The subscription should be in "Active" status, indicating that the payment was successful, and the subscription is active.
 
 ***
+
+### Renew Subscription via PayFast
+
+To verify the renewal process for a subscription using the PayFast Payment Gateway.
+
+**Test Steps:**
+
+1. 1. Follow Steps from the above "Test Subscription Product with PayFast Payment Gateway" test case.
+2. Go to "My Account" > "Orders."
+3. Find the order related to the subscription purchase and click on it to view the order details.
+4. Locate the related subscription information.
+5. Click on the "Renew" button for the subscription.
+
+**Expected Result:** 
+
+The subscription renewal process should be triggered, and the customer should be charged automatically using the PayFast Payment Gateway for the next billing cycle.
+
+
+

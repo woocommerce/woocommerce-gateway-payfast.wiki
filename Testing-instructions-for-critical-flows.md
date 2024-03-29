@@ -24,24 +24,22 @@ The plugin should install and activate without any errors. A success message sho
 
 ***
 
+### Verify status when the core plugin 'WooCommerce' is not active.
 
-### Can see a message when the core plugin (WooCommerce) is not active
-
-This plugin is an extension of WooCommerce so plugin should check the active status of WooCommerce when activating.
-If WooCommerce is not active, it should give Notice in the admin area to activate WooCommerce first.
+This plugin is an extension of WooCommerce, plugin should check the active status of WooCommerce when activating.
+If WooCommerce is not active, the 'Activate' button should be disabled. 
 
 **Test Steps:**
 
 1. Go to the Plugins section of the WordPress dashboard. 
 2. Deactivate WooCommerce if active.
-3. Activate the plugin. 
-4. Check the header area of the dashboard. 
-5. Check the error log file
-
+3. Try to activate this extension. 
 
 **Expected Result-** 
 
-A message should appear for the admin to activate the core plugin and there should not be any critical/fatal error in log file. 
+1. The Plugin 'Activate' button should be disabled, and the admin should not be able to activate the plugin.
+2. A notice 'This plugin cannot be activated because required plugins are missing or inactive.' below the plugin should appear. 
+
 
 ***
 

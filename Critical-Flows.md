@@ -1,7 +1,7 @@
 User Type | Flow Area | Flow Name | Testing instructions | E2E Test Status
 -- | -- | -- | -- | -- 
 Merchant | Configuration| Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) | ✅ 
-Merchant |Configuration | Verify dependent plugin 'Require' functionality when the core plugin 'WooCommerce' is not active | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#verify-status-when-the-core-plugin-woocommerce-is-not-active) | n/a
+Merchant |Configuration | Verify dependent plugin 'Require' functionality when the core plugin 'WooCommerce' is not active | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#verify-dependent-plugin-require-functionality-when-the-core-plugin-woocommerce-is-not-active) | n/a
 Merchant |Configuration |Payfast Gateway Disabled with Non-ZAR Currency | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#payfast-gateway-disabled-with-non-zar-currency) | ✅
 Merchant |Configuration | Payfast Plugin Compatibility with ZAR Store Currency | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#payfast-plugin-compatibility-with-zar-store-currency) | ✅
 Merchant | Functional | Enable Payfast Option | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#enable-payfast-option) | ✅

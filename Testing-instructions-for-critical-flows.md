@@ -24,7 +24,7 @@ The plugin should install and activate without any errors. A success message sho
 
 ***
 
-### Verify status when the core plugin 'WooCommerce' is not active.
+### Verify dependent plugin 'Require' functionality when the core plugin 'WooCommerce' is not active
 
 This plugin is an extension of WooCommerce, plugin should check the active status of WooCommerce when activating.
 If WooCommerce is not active, the 'Activate' button should be disabled. 

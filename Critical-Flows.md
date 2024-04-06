@@ -1,3 +1,7 @@
+#### The Critical Flows are documented using the Storefront theme. However, if the flow pertains to Blocks, such as the Block Checkout or Block Cart page, please switch to the Twenty-Twenty Four theme for testing or executing these flows.
+
+-------
+
 User Type | Flow Area | Flow Name | Testing instructions | E2E Test Status
 -- | -- | -- | -- | -- 
 Merchant | Configuration| Plugin Activation Without Errors | [Refer](https://github.com/woocommerce/woocommerce-gateway-payfast/wiki/Testing-instructions-for-critical-flows#plugin-activation-without-errors) | ✅ 

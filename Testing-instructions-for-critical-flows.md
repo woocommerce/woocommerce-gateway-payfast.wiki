@@ -357,8 +357,15 @@ To verify the functionality of the PayFast Payment Gateway with a subscription p
 8. Find the order related to the subscription purchase and click on it to view the order details.
 9. Locate the related subscription information.
 
-**Expected Result:** The subscription should be in "Active" status, indicating that the payment was successful, and the subscription is active.
-
+**Expected Result:** 
+1. The subscription should be in "Active" status, indicating that the payment was successful, and the subscription is active.
+2. User is able to purchase multiple subscriptions in a single order from both:
+    * Block Checkout
+    * Shortcode (Classic) Checkout
+* Order is successfully placed without errors
+* Order status is set to Processing
+* All purchased subscriptions are created successfully
+* Each subscription is set to Active
 ***
 
 ### Renew Subscription via PayFast
